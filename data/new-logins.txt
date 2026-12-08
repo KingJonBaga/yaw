@@ -7,10 +7,6 @@ e.reyes@mhms.example                          physician  doctor2026
 l.park@mhms.example                           midwife    midwife2026
 d.cruz@mhms.example                           caretaker  caretaker2026
 admin@gmail.com                               sysadmin   admin2026
-test.patient.1795454415323@example.com        mother     patient2026
-ui.patient.1795454420104@example.com          mother     patient2026
-ui.test.1795455547996@example.com             mother     patient2026
-invitee.1795457597236@example.com             midwife    midwife2026
 b.reyes@bhw.example                           bhw        bhw2026
 c.lim@rhu.example                             midwife    midwife2026
 a.okafor@rhu.example                          physician  doctor2026
